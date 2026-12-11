@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    </head>
+    <body>
+        <button onclick="
+        const randomguess= Math.random();
+        let computerguess='';
+        if(randomguess>0 && randomguess<1/3){
+            computerguess='rock';
+        }else if(randomguess>1/3 && randomguess <2/3){
+            computerguess='paper';
+        }else{
+            computerguess='scissor';
+        }
+        if(computerguess ==='rock'){
+            alert('you choose rock ,computer choose rock so draw');
+        }else if(computerguess ==='paper'){
+            alert('you choose rock ,computer choose paper so compuetr win');
+        }else{
+            alert('you choose rock ,computer choose scissor so you win');
+        }
+        ">rock</button>
+        <button onclick="
+        const randomguess2=Math.random();
+        let computerguess2='';
+        if(randomguess2>0 &&randomguess2<1/3){
+            computerguess='rock';
+        }else if(randomguess2>1/3 && randomguess2<2/3){
+            computerguess2='paper';
+        }else{
+            computerguess2='scissor';
+        }
+        if(computerguess2 === 'rock'){
+            alert('you choose paper and computer choose rock you win');
+        }else if(computerguess2=== 'paper'){
+            alert('you choose paper and commputer choose paper so tie');
+        }else{
+            alert('you choose paper computer choose scissor you loose');
+        } 
+        ">paper</button>
+        <button onclick="
+        let randomguess3=Math.random();
+        let computerguess3='';
+        if (randomguess3>0 && randomguess3<1/3){
+            computerguess='rock';
+        }else if(randomguess3>1/3 && randomguess3<2/3){
+            computerguess3='paper';
+
+        }else{
+            computerguess3='scissor';
+        }
+        if(computerguess3==='rock'){
+            alert('you choose scisoor and computer choose rock so computer win');
+        }else if(computerguess3==='paper'){
+            alert('you choose scissor and computer choose paper so you win');
+
+        }else{
+            alert('you choose scissor and computert choose scissor so draw');
+
+        }
+        
+        
+        ">scissor</button>
+    </body>
+</html>
